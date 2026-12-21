@@ -51,11 +51,3 @@ h1{background-color: #97C24A;
 		font-size: 20px;
 		text-align: center;
 	}
-
-	video-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-}
-
